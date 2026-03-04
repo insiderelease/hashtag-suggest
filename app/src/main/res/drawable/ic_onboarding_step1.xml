@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Placeholder per illustrazione step 1: Browser con cookie -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M20,30 L180,30 L180,170 L20,170 Z" />
+    <!-- Barra del browser -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M20,30 L180,30 L180,55 L20,55 Z" />
+    <!-- Pulsanti browser -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M35,42.5 m-5,0 a5,5 0 1,1 10,0 a5,5 0 1,1 -10,0" />
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M55,42.5 m-5,0 a5,5 0 1,1 10,0 a5,5 0 1,1 -10,0" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M75,42.5 m-5,0 a5,5 0 1,1 10,0 a5,5 0 1,1 -10,0" />
+    <!-- Icona cookie -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M100,100 m-30,0 a30,30 0 1,1 60,0 a30,30 0 1,1 -60,0" />
+    <!-- Chips nel cookie -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M90,90 m-4,0 a4,4 0 1,1 8,0 a4,4 0 1,1 -8,0" />
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M110,95 m-3,0 a3,3 0 1,1 6,0 a3,3 0 1,1 -6,0" />
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M100,115 m-3.5,0 a3.5,3.5 0 1,1 7,0 a3.5,3.5 0 1,1 -7,0" />
+</vector>

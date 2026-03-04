@@ -1,0 +1,94 @@
+<resources>
+    <string name="app_name">Hashtag Suggest</string>
+    
+    <!-- Schermata Onboarding -->
+    <string name="onboarding_title">Benvenuto in Hashtag Suggest</string>
+    <string name="onboarding_subtitle">Trova profili Instagram interessati a un follow-back</string>
+    <string name="onboarding_step1_title">Copia il tuo Session ID</string>
+    <string name="onboarding_step1_desc">Accedi a Instagram dal browser Chrome sul tuo PC, apri gli Strumenti di Sviluppo (F12), vai su Application → Cookies, e copia il valore di sessionid.</string>
+    <string name="onboarding_step2_title">Incolla qui</string>
+    <string name="onboarding_step2_desc">Incolla il sessionid nel campo sottostante. Non preoccuparti, i dati sono crittografati e salvati in modo sicuro sul tuo dispositivo.</string>
+    <string name="onboarding_step3_title">Inizia a Scansionare</string>
+    <string name="onboarding_step3_desc">Aggiungi gli hashtag che ti interessano e avvia la scansione per trovare profili potenzialmente interessati.</string>
+    
+    <!-- Placeholder per Session ID -->
+    <string name="session_id_hint">Incolla qui il tuo sessionid…</string>
+    <string name="verify_session">Verifica Sessione</string>
+    <string name="session_verified">Sessione verificata con successo!</string>
+    <string name="session_invalid">Sessione non valida. Verifica di aver copiato correttamente il sessionid.</string>
+    
+    <!-- Home -->
+    <string name="home_title">Hashtag Monitorati</string>
+    <string name="add_hashtag">Aggiungi Hashtag</string>
+    <string name="start_multi_scan">Avvia Scansione Multipla</string>
+    <string name="no_hashtags">Nessun hashtag monitorato. Aggiungi il tuo primo hashtag per iniziare!</string>
+    <string name="hashtag_hint">Inserisci hashtag (senza #)</string>
+    
+    <!-- Scan -->
+    <string name="scan_title">Scansione in Corso</string>
+    <string name="scan_status_idle">In attesa…</string>
+    <string name="scan_status_scanning">Scansione in corso…</string>
+    <string name="scan_status_paused">Scansione in pausa</string>
+    <string name="scan_status_finished">Scansione completata!</string>
+    <string name="scan_status_error">Errore durante la scansione</string>
+    <string name="pause">Pausa</string>
+    <string name="resume">Riprendi</string>
+    <string name="cancel">Annulla</string>
+    <string name="requests_count">Richieste: %1$d / %2$d</string>
+    
+    <!-- Risultati -->
+    <string name="results_title">Risultati</string>
+    <string name="open_profile">Apri Profilo</string>
+    <string name="followers">Followers: %1$s</string>
+    <string name="following">Following: %1$s</string>
+    <string name="ratio">Ratio: %1$.2f%%</string>
+    <string name="last_post">Ultimo post: %1$s</string>
+    <string name="no_results">Nessun risultato trovato. Prova a modificare i filtri.</string>
+    
+    <!-- Filtri -->
+    <string name="filters_title">Filtri</string>
+    <string name="min_followers">Min Followers</string>
+    <string name="max_following">Max Following</string>
+    <string name="min_ratio">Min Ratio Followback</string>
+    <string name="max_days_last_post">Max Giorni Ultimo Post</string>
+    <string name="exclude_business">Escludi Account Business</string>
+    <string name="exclude_verified">Escludi Account Verificati</string>
+    <string name="apply_filters">Applica Filtri</string>
+    <string name="reset_filters">Resetta Filtri</string>
+    
+    <!-- Ordinamento -->
+    <string name="sort_by">Ordina per</string>
+    <string name="sort_ratio_desc">Ratio (decrescente)</string>
+    <string name="sort_followers_desc">Followers (decrescente)</string>
+    <string name="sort_last_post_recent">Ultimo Post (più recente)</string>
+    <string name="sort_username">Username (A-Z)</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Impostazioni</string>
+    <string name="export_backup">Esporta Backup Sessione</string>
+    <string name="import_backup">Importa Backup Sessione</string>
+    <string name="backup_exported">Backup esportato con successo</string>
+    <string name="backup_imported">Backup importato con successo</string>
+    <string name="backup_error">Errore durante il backup</string>
+    <string name="clear_session">Cancella Sessione</string>
+    <string name="session_cleared">Sessione cancellata</string>
+    <string name="about">Informazioni</string>
+    <string name="version">Versione %1$s</string>
+    
+    <!-- Errori -->
+    <string name="error_429">Troppe richieste. Attendi qualche minuto prima di riprovare.</string>
+    <string name="error_challenge_required">Instagram richiede una verifica. Accedi dal browser e completa il challenge.</string>
+    <string name="error_login_required">Sessione scaduta. Estrai nuovamente il sessionid.</string>
+    <string name="error_network">Errore di rete. Verifica la tua connessione.</string>
+    <string name="error_generic">Si è verificato un errore. Riprova più tardi.</string>
+    <string name="error_session_expired_warning">La tua sessione potrebbe essere scaduta (ultimo utilizzo: %1$s giorni fa). Considera di estrarre un nuovo sessionid.</string>
+    
+    <!-- Warning -->
+    <string name="warning_request_limit">Hai raggiunto il limite di richieste per questa sessione (%1$d). Attendi prima di continuare.</string>
+    <string name="warning_rate_limit">Avvicinandosi al limite di richieste. Rallentamento in corso…</string>
+    
+    <!-- Ratio Badge -->
+    <string name="ratio_excellent">Eccellente</string>
+    <string name="ratio_good">Buono</string>
+    <string name="ratio_poor">Basso</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Placeholder per illustrazione step 2: Input field con incolla -->
+    <!-- Sfondo telefono -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M40,20 L160,20 Q170,20 170,30 L170,170 Q170,180 160,180 L40,180 Q30,180 30,170 L30,30 Q30,20 40,20" />
+    <!-- Schermo -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,40 L155,40 L155,160 L45,160 Z" />
+    <!-- Input field -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M55,80 L145,80 Q150,80 150,85 L150,105 Q150,110 145,110 L55,110 Q50,110 50,105 L50,85 Q50,80 55,80" />
+    <!-- Testo placeholder -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M60,95 L100,95 L100,98 L60,98 Z" />
+    <!-- Icona incolla -->
+    <path
+        android:fillColor="#6200EE"
+        android:pathData="M130,85 L140,85 L140,105 L130,105 Z" />
+    <!-- Mano che incolla -->
+    <path
+        android:fillColor="#FFCCBC"
+        android:pathData="M120,120 Q130,115 135,125 L140,140 Q142,145 138,148 L125,155 Q120,158 115,155 L105,145 Q100,140 105,135 Z" />
+</vector>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Sfondo dello splash screen -->
+    <item android:drawable="@color/purple_500" />
+    
+    <!-- Logo/icona al centro -->
+    <item
+        android:width="120dp"
+        android:height="120dp"
+        android:gravity="center">
+        <shape android:shape="oval">
+            <solid android:color="@color/white" />
+        </shape>
+    </item>
+    
+    <!-- Cerchio interno con gradiente Instagram-like -->
+    <item
+        android:width="100dp"
+        android:height="100dp"
+        android:gravity="center">
+        <shape android:shape="oval">
+            <gradient
+                android:angle="45"
+                android:endColor="@color/instagram_pink"
+                android:startColor="@color/instagram_purple"
+                android:type="linear" />
+        </shape>
+    </item>
+    
+    <!-- Simbolo # al centro -->
+    <item
+        android:width="60dp"
+        android:height="60dp"
+        android:gravity="center">
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent" />
+        </shape>
+    </item>
+</layer-list>

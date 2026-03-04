@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Placeholder per illustrazione step 3: Scansione e risultati -->
+    <!-- Sfondo telefono -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M40,20 L160,20 Q170,20 170,30 L170,170 Q170,180 160,180 L40,180 Q30,180 30,170 L30,30 Q30,20 40,20" />
+    <!-- Schermo -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,40 L155,40 L155,160 L45,160 Z" />
+    <!-- Hashtag icon -->
+    <path
+        android:fillColor="#E1306C"
+        android:pathData="M70,60 L75,60 L75,140 L70,140 Z" />
+    <path
+        android:fillColor="#E1306C"
+        android:pathData="M90,60 L95,60 L95,140 L90,140 Z" />
+    <path
+        android:fillColor="#E1306C"
+        android:pathData="M55,85 L110,85 L110,90 L55,90 Z" />
+    <path
+        android:fillColor="#E1306C"
+        android:pathData="M55,110 L110,110 L110,115 L55,115 Z" />
+    <!-- Progress bar -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M55,130 L145,130 L145,140 L55,140 Z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M55,130 L115,130 L115,140 L55,140 Z" />
+    <!-- User icons -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M125,70 m-8,0 a8,8 0 1,1 16,0 a8,8 0 1,1 -16,0" />
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M140,85 m-8,0 a8,8 0 1,1 16,0 a8,8 0 1,1 -16,0" />
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M125,100 m-8,0 a8,8 0 1,1 16,0 a8,8 0 1,1 -16,0" />
+</vector>
